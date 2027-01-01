@@ -1,4 +1,4 @@
-import unittest
+﻿import unittest
 from EmotionDetection.emotion_detection import emotion_detector
 
 
@@ -20,4 +20,5 @@ class TestEmotionDetection(unittest.TestCase):
         self.assertEqual(result_5['dominant_emotion'], 'fear')
 
 
-unittest.main()
+if __name__ == '__main__':
+    unittest.main()
